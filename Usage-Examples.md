@@ -4,13 +4,13 @@
 stemmer = OrengoStemmer() # or PorterStemmer() or SavoyStemmer()
 ```
 
-### Simple
+### Simple usage
 
 ```py
 print stemmer.getWordStem("extremamente")
 ```
 
-### Complete
+### A more complex usage (ignoring stopwords and known entities) 
 
 ```py
 stemmer.enableCaching(1000)
