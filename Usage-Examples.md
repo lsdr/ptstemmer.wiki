@@ -1,4 +1,4 @@
-### Creating a new stemmer instance
+### Creating a new stemmer instance:
 
 ```py
 stemmer = OrengoStemmer() # or PorterStemmer() or SavoyStemmer()
